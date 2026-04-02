@@ -1,0 +1,22 @@
+﻿<style>
+	h1 {
+		color: red;
+	}
+	h2 {
+		color: green;
+	}
+	h3 {
+		color: blue;
+	}
+</style>
+<h1>
+	@ViewData["group"]
+</h1>
+<h2>
+	/* bunu biz viewdata ilede yaza bilerik demek olar eyni prosesi yerine yetirirler yazilislari yanlizca ferqlidir birde viewbag daha onculdur irelidedir*/
+	@ViewBag.Group
+</h2>
+<h3>
+	@TempData["Group"]
+</h3>
+

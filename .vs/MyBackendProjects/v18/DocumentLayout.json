@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\views\\test\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\views\\test\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\data\\migrations\\20260402115532_mig_100.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\data\\migrations\\20260402115532_mig_100.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6B1A21-7F35-DD60-15C2-4CA505D5DFE4}|..\\EternaApp\\EternaApp\\EternaApp.csproj|c:\\users\\pc\\onedrive\\desktop\\eternaapp\\eternaapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6B1A21-7F35-DD60-15C2-4CA505D5DFE4}|..\\EternaApp\\EternaApp\\EternaApp.csproj|c:\\users\\pc\\onedrive\\desktop\\eternaapp\\eternaapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6B1A21-7F35-DD60-15C2-4CA505D5DFE4}|..\\EternaApp\\EternaApp\\EternaApp.csproj|c:\\users\\pc\\onedrive\\desktop\\eternaapp\\eternaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6B1A21-7F35-DD60-15C2-4CA505D5DFE4}|..\\EternaApp\\EternaApp\\EternaApp.csproj|c:\\users\\pc\\onedrive\\desktop\\eternaapp\\eternaapp\\eternaapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\data\\viewactionwaysdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\data\\viewactionwaysdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\viewactionways.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\viewactionways.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|c:\\users\\pc\\onedrive\\desktop\\mybackendprojects\\viewactionways\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB5607BA-B3E9-4C74-A887-D981B9E24CE2}|ViewActionWays\\ViewActionWays.csproj|solutionrelative:viewactionways\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260402115532_mig_100.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Data\\Migrations\\20260402115532_mig_100.cs",
+              "RelativeDocumentMoniker": "ViewActionWays\\Data\\Migrations\\20260402115532_mig_100.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Data\\Migrations\\20260402115532_mig_100.cs",
+              "RelativeToolTip": "ViewActionWays\\Data\\Migrations\\20260402115532_mig_100.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:01:46.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ViewActionWays\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\appsettings.Development.json",
+              "RelativeToolTip": "ViewActionWays\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T12:01:46.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "..\\EternaApp\\EternaApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\appsettings.Development.json",
+              "RelativeToolTip": "..\\EternaApp\\EternaApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T12:01:46.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\EternaApp\\EternaApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\appsettings.json",
+              "RelativeToolTip": "..\\EternaApp\\EternaApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T12:01:46.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Program.cs",
+              "RelativeDocumentMoniker": "ViewActionWays\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Program.cs",
+              "RelativeToolTip": "ViewActionWays\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:01:46.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "ViewActionWays\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Controllers\\TestController.cs",
+              "RelativeToolTip": "ViewActionWays\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:01:46.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Views\\Test\\Index.cshtml",
+              "RelativeDocumentMoniker": "ViewActionWays\\Views\\Test\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Views\\Test\\Index.cshtml",
+              "RelativeToolTip": "ViewActionWays\\Views\\Test\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-02T12:01:46.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\EternaApp\\EternaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\Program.cs",
+              "RelativeToolTip": "..\\EternaApp\\EternaApp\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:01:46.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ViewActionWays\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ViewActionWays\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-02T12:01:47.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ViewActionWays\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ViewActionWays\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:01:47.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewActionWaysDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Data\\ViewActionWaysDbContext.cs",
+              "RelativeDocumentMoniker": "ViewActionWays\\Data\\ViewActionWaysDbContext.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Data\\ViewActionWaysDbContext.cs",
+              "RelativeToolTip": "ViewActionWays\\Data\\ViewActionWaysDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:01:47.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EternaApp.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\EternaApp.csproj",
+              "RelativeDocumentMoniker": "..\\EternaApp\\EternaApp\\EternaApp.csproj",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\EternaApp\\EternaApp\\EternaApp.csproj",
+              "RelativeToolTip": "..\\EternaApp\\EternaApp\\EternaApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-02T12:01:47.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewActionWays.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\ViewActionWays.csproj",
+              "RelativeDocumentMoniker": "ViewActionWays\\ViewActionWays.csproj",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\ViewActionWays.csproj",
+              "RelativeToolTip": "ViewActionWays\\ViewActionWays.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-02T12:01:47.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "ViewActionWays\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\MyBackendProjects\\ViewActionWays\\Models\\Product.cs",
+              "RelativeToolTip": "ViewActionWays\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T12:01:47.321Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
